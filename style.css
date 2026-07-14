@@ -1,0 +1,131 @@
+body{
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Swiggy orange */
+.swiggy{
+  background:#FC8019;
+}
+
+/* Rounded input */
+.input-box{
+  border-radius:12px;
+  padding:14px;
+}
+
+/* Card hover */
+.card-hover:hover{
+  transform: scale(1.03);
+  transition:0.3s;
+}
+
+/* Scroll section */
+.scroll-x{
+  overflow-x:auto;
+  white-space:nowrap;
+}
+.scroll-x div{
+  display:inline-block;
+}
+
+body {
+    background: #f5f5f5;
+    font-family: Arial, sans-serif;
+  }
+
+  .food-scroll {
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+  }
+
+  .food-scroll::-webkit-scrollbar {
+    display: none;
+  }
+
+  .food-item {
+    display: inline-block;
+    text-align: center;
+    margin-right: 25px;
+  }
+
+  .food-item img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    transition: 0.3s;
+  }
+
+  .food-item img:hover {
+    transform: scale(1.1);
+  }
+
+  .restaurant-card img {
+    height: 200px;
+    object-fit: cover;
+  }
+
+  body {
+  background: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+/* Card Image Overlay */
+.card-img-overlay {
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+  border-radius: 15px;
+}
+
+/* Rating Badge */
+.rating {
+  background: #16a34a;
+  color: white;
+  padding: 2px 8px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+/* Offer Tags */
+.offer {
+  background: #16a34a;
+  color: white;
+  font-size: 13px;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.bank-offer {
+  background: #d1fae5;
+  color: #065f46;
+  font-size: 13px;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+/* Scroll Buttons */
+.scroll-btn {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* App Banner */
+.app-banner {
+  background: #0f172a;
+  color: white;
+  border-radius: 10px;
+}
+
+/* Footer buttons */
+.city-btn{
+  border:1px solid #ddd;
+  padding:12px 20px;
+  border-radius:12px;
+  background:white;
+}  
